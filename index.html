@@ -125,6 +125,27 @@ footer img{width:70px;margin:0 auto 10px;mix-blend-mode:screen}
 .rv{opacity:0;transform:translateY(50px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+/* FICHA */
+.ficha{background:radial-gradient(ellipse at top,rgba(225,6,0,.16),transparent 60%)}
+.form{max-width:760px;margin:0 auto;background:linear-gradient(180deg,#140909,#0a0707);border:1px solid rgba(225,6,0,.45);padding:36px 30px;clip-path:polygon(20px 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%,0 20px);box-shadow:0 0 50px rgba(225,6,0,.18)}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fd{display:flex;flex-direction:column;gap:7px}.fd.full{grid-column:1/-1}
+.fd label,.fd .lb{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.fd input,.fd select{background:#050404;border:1px solid rgba(255,255,255,.14);color:#fff;font-family:'Rajdhani';font-size:18px;font-weight:600;padding:13px 14px;outline:0;transition:.2s;width:100%}
+.fd input:focus,.fd select:focus{border-color:var(--red2);box-shadow:0 0 0 3px rgba(225,6,0,.2)}
+.fd input.err,.fd select.err{border-color:#ff2a1a;background:#1a0606}
+.opts{display:flex;gap:10px;flex-wrap:wrap}
+.opts label{cursor:pointer;color:#fff;letter-spacing:1px;font-size:15px}
+.opts input{display:none}
+.opts span{display:inline-block;padding:10px 18px;border:1px solid rgba(255,255,255,.18);transition:.2s;text-transform:uppercase;font-weight:700}
+.opts input:checked+span{background:linear-gradient(135deg,#e10600,#7a0300);border-color:var(--red2);box-shadow:0 0 18px rgba(225,6,0,.4)}
+.opts.err span{border-color:#ff2a1a}
+.chk{display:flex;gap:10px;align-items:flex-start;color:#ccc;font-size:16px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:#e10600;margin-top:3px;flex:0 0 auto}
+.fmsg{color:#ff5a45;font-weight:700;text-align:center;min-height:24px;margin-top:14px}
+.form .btn{width:100%;justify-content:center;border:0;cursor:pointer;margin-top:8px;font-size:19px}
+.fnote{text-align:center;color:#999;font-size:15px;margin-top:12px}
+@media(max-width:900px){.fg{grid-template-columns:1fr}.form{padding:28px 18px}}
 /* RESPONSIVO */
 @media(max-width:900px){
  nav .links{display:none}
@@ -140,8 +161,8 @@ footer img{width:70px;margin:0 auto 10px;mix-blend-mode:screen}
 
 <nav id="nav">
  <a href="#topo" class="brand h"><img src="logo.png" alt="Logo NEXUS PRIME"><span><span class="silver">Nexus</span> <span class="redt">Prime</span></span></a>
- <div class="links"><a href="#missao">Missão</a><a href="#valores">Valores</a><a href="#estrutura">Estrutura</a><a href="#elenco">Elenco</a><a href="#seletiva">Seletiva</a></div>
- <a href="#seletiva" class="btn btn-red nav-cta">Recrutamento</a>
+ <div class="links"><a href="#missao">Missão</a><a href="#valores">Valores</a><a href="#estrutura">Estrutura</a><a href="#elenco">Elenco</a><a href="#seletiva">Seletiva</a><a href="#inscricao">Inscrição</a></div>
+ <a href="#inscricao" class="btn btn-red nav-cta">Inscrição</a>
 </nav>
 
 <header class="hero" id="topo">
@@ -195,10 +216,10 @@ footer img{width:70px;margin:0 auto 10px;mix-blend-mode:screen}
  <div class="wrap">
   <div class="title rv"><div class="h"><span class="silver">Elenco</span> <span class="redt">Oficial</span></div><p>Cada vaga é conquistada na seletiva. A sua pode ser a próxima.</p><div class="line"></div></div>
   <div class="roster">
-   <div class="player mist rv"><svg class="shadow" viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1414"/><stop offset="1" stop-color="#050404"/></linearGradient></defs><path fill="url(#sg)" d="M100 22c-24 0-42 19-42 44 0 17 8 31 20 39l-2 10c-38 8-62 30-68 66l-4 79h192l-4-79c-6-36-30-58-68-66l-2-10c12-8 20-22 20-39 0-25-18-44-42-44z"/><text x="100" y="86" text-anchor="middle" font-family="Russo One,sans-serif" font-size="46" fill="#e10600" opacity=".85">?</text></svg><div class="role">Rush</div><div class="nick h silver">Vaga aberta</div><a class="st" href="#seletiva">Faça a seletiva</a></div>
-   <div class="player mist rv d1"><svg class="shadow" viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1414"/><stop offset="1" stop-color="#050404"/></linearGradient></defs><path fill="url(#sg)" d="M100 22c-24 0-42 19-42 44 0 17 8 31 20 39l-2 10c-38 8-62 30-68 66l-4 79h192l-4-79c-6-36-30-58-68-66l-2-10c12-8 20-22 20-39 0-25-18-44-42-44z"/><text x="100" y="86" text-anchor="middle" font-family="Russo One,sans-serif" font-size="46" fill="#e10600" opacity=".85">?</text></svg><div class="role">Rush</div><div class="nick h silver">Vaga aberta</div><a class="st" href="#seletiva">Faça a seletiva</a></div>
-   <div class="player mist rv d2"><svg class="shadow" viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1414"/><stop offset="1" stop-color="#050404"/></linearGradient></defs><path fill="url(#sg)" d="M100 22c-24 0-42 19-42 44 0 17 8 31 20 39l-2 10c-38 8-62 30-68 66l-4 79h192l-4-79c-6-36-30-58-68-66l-2-10c12-8 20-22 20-39 0-25-18-44-42-44z"/><text x="100" y="86" text-anchor="middle" font-family="Russo One,sans-serif" font-size="46" fill="#e10600" opacity=".85">?</text></svg><div class="role">Suporte</div><div class="nick h silver">Vaga aberta</div><a class="st" href="#seletiva">Faça a seletiva</a></div>
-   <div class="player mist rv d3"><svg class="shadow" viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1414"/><stop offset="1" stop-color="#050404"/></linearGradient></defs><path fill="url(#sg)" d="M100 22c-24 0-42 19-42 44 0 17 8 31 20 39l-2 10c-38 8-62 30-68 66l-4 79h192l-4-79c-6-36-30-58-68-66l-2-10c12-8 20-22 20-39 0-25-18-44-42-44z"/><text x="100" y="86" text-anchor="middle" font-family="Russo One,sans-serif" font-size="46" fill="#e10600" opacity=".85">?</text></svg><div class="role">Sniper</div><div class="nick h silver">Vaga aberta</div><a class="st" href="#seletiva">Faça a seletiva</a></div>
+   <div class="player mist rv"><svg class="shadow" viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1414"/><stop offset="1" stop-color="#050404"/></linearGradient></defs><path fill="url(#sg)" d="M100 22c-24 0-42 19-42 44 0 17 8 31 20 39l-2 10c-38 8-62 30-68 66l-4 79h192l-4-79c-6-36-30-58-68-66l-2-10c12-8 20-22 20-39 0-25-18-44-42-44z"/><text x="100" y="86" text-anchor="middle" font-family="Russo One,sans-serif" font-size="46" fill="#e10600" opacity=".85">?</text></svg><div class="role">Rush</div><div class="nick h silver">Vaga aberta</div><a class="st" href="#inscricao">Faça a seletiva</a></div>
+   <div class="player mist rv d1"><svg class="shadow" viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1414"/><stop offset="1" stop-color="#050404"/></linearGradient></defs><path fill="url(#sg)" d="M100 22c-24 0-42 19-42 44 0 17 8 31 20 39l-2 10c-38 8-62 30-68 66l-4 79h192l-4-79c-6-36-30-58-68-66l-2-10c12-8 20-22 20-39 0-25-18-44-42-44z"/><text x="100" y="86" text-anchor="middle" font-family="Russo One,sans-serif" font-size="46" fill="#e10600" opacity=".85">?</text></svg><div class="role">Rush</div><div class="nick h silver">Vaga aberta</div><a class="st" href="#inscricao">Faça a seletiva</a></div>
+   <div class="player mist rv d2"><svg class="shadow" viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1414"/><stop offset="1" stop-color="#050404"/></linearGradient></defs><path fill="url(#sg)" d="M100 22c-24 0-42 19-42 44 0 17 8 31 20 39l-2 10c-38 8-62 30-68 66l-4 79h192l-4-79c-6-36-30-58-68-66l-2-10c12-8 20-22 20-39 0-25-18-44-42-44z"/><text x="100" y="86" text-anchor="middle" font-family="Russo One,sans-serif" font-size="46" fill="#e10600" opacity=".85">?</text></svg><div class="role">Suporte</div><div class="nick h silver">Vaga aberta</div><a class="st" href="#inscricao">Faça a seletiva</a></div>
+   <div class="player mist rv d3"><svg class="shadow" viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1414"/><stop offset="1" stop-color="#050404"/></linearGradient></defs><path fill="url(#sg)" d="M100 22c-24 0-42 19-42 44 0 17 8 31 20 39l-2 10c-38 8-62 30-68 66l-4 79h192l-4-79c-6-36-30-58-68-66l-2-10c12-8 20-22 20-39 0-25-18-44-42-44z"/><text x="100" y="86" text-anchor="middle" font-family="Russo One,sans-serif" font-size="46" fill="#e10600" opacity=".85">?</text></svg><div class="role">Sniper</div><div class="nick h silver">Vaga aberta</div><a class="st" href="#inscricao">Faça a seletiva</a></div>
   </div>
  </div>
 </section>
@@ -207,13 +228,35 @@ footer img{width:70px;margin:0 auto 10px;mix-blend-mode:screen}
  <div class="wrap">
   <div class="title rv"><div class="h"><span class="silver">Como</span> <span class="redt">entrar</span></div><p>Recrutamos jogadores para Solo, Duo e Squad. Três passos para vestir a camisa da NEXUS PRIME.</p><div class="line"></div></div>
   <div class="steps">
-   <div class="step rv"><h3 class="h silver">Chama no WhatsApp</h3><p>Mande seu nick, ID e nível no WhatsApp <b>(65) 99975-8849</b> ou na DM do @nexus.primme.</p></div>
+   <div class="step rv"><h3 class="h silver">Preencha a ficha</h3><p>Nome, nick, ID e nível na <a href="#inscricao" style="color:var(--gold);font-weight:700">ficha de inscrição</a>. Ela cai direto no nosso WhatsApp.</p></div>
    <div class="step rv d1"><h3 class="h silver">Faça a seletiva</h3><p>Você joga uma partida de teste com a gente: mostre seu jogo e sua atitude.</p></div>
    <div class="step rv d2"><h3 class="h silver">Entre no elenco</h3><p>Aprovado? Seu nick entra no elenco oficial e você começa a treinar com a line.</p></div>
   </div>
   <div class="modes rv"><div class="mt">Recrutamento aberto para</div><div class="ml"><span>👤 Solo</span><span>👥 Duo</span><span>🔥 Squad</span></div></div>
   <div class="req rv"><span>⚡ Nível 60+</span><span>🏷️ Tag NX obrigatória no nick</span><span>🤝 Respeito</span><span>📅 Compromisso</span><span>📈 Vontade de evoluir</span></div>
-  <div class="ctas rv" style="margin-top:40px"><a class="btn btn-red" href="https://wa.me/5565999758849?text=Ol%C3%A1!%20Quero%20fazer%20a%20seletiva%20da%20NEXUS%20PRIME.%20Meu%20nick%3A%20%20%7C%20ID%3A%20%20%7C%20N%C3%ADvel%3A%20%20%7C%20Modo%20(Solo%2FDuo%2FSquad)%3A%20" target="_blank" rel="noopener">» Quero minha vaga no WhatsApp</a></div>
+  <div class="ctas rv" style="margin-top:40px"><a class="btn btn-red" href="#inscricao">» Preencher minha ficha</a></div>
+ </div>
+</section>
+
+<section class="ficha" id="inscricao">
+ <div class="wrap">
+  <div class="title rv"><div class="h"><span class="silver">Ficha de</span> <span class="redt">inscrição</span></div><p>Garanta sua vaga na seletiva. Preencha, toque em enviar e a ficha chega direto no WhatsApp da NEXUS PRIME.</p><div class="line"></div></div>
+  <form class="form rv" id="fichaForm" novalidate>
+   <div class="fg">
+    <div class="fd full"><label for="fNome">Nome</label><input id="fNome" maxlength="60" placeholder="Seu nome" autocomplete="name"></div>
+    <div class="fd"><label for="fNick">Nick no Free Fire</label><input id="fNick" maxlength="30" placeholder="Ex.: NX・Fulano"></div>
+    <div class="fd"><label for="fId">ID do Free Fire</label><input id="fId" inputmode="numeric" maxlength="14" placeholder="Só números"></div>
+    <div class="fd"><label for="fNivel">Nível da conta</label><input id="fNivel" inputmode="numeric" maxlength="3" placeholder="Mínimo 60"></div>
+    <div class="fd"><label for="fIdade">Idade</label><input id="fIdade" inputmode="numeric" maxlength="2" placeholder="Ex.: 18"></div>
+    <div class="fd full"><span class="lb">Possui troca de nick?</span><div class="opts" id="oTroca"><label><input type="radio" name="troca" value="Sim"><span>✅ Sim</span></label><label><input type="radio" name="troca" value="Não"><span>❌ Não</span></label><label><input type="radio" name="troca" value="Já uso a tag NX"><span>🏷️ Já uso a tag NX</span></label></div></div>
+    <div class="fd full"><span class="lb">Função</span><div class="opts" id="oFuncao"><label><input type="radio" name="funcao" value="Rush"><span>Rush</span></label><label><input type="radio" name="funcao" value="Suporte"><span>Suporte</span></label><label><input type="radio" name="funcao" value="Sniper"><span>Sniper</span></label><label><input type="radio" name="funcao" value="Coringa"><span>Coringa</span></label></div></div>
+    <div class="fd full"><span class="lb">Modo</span><div class="opts" id="oModo"><label><input type="radio" name="modo" value="Solo"><span>👤 Solo</span></label><label><input type="radio" name="modo" value="Duo"><span>👥 Duo</span></label><label><input type="radio" name="modo" value="Squad"><span>🔥 Squad</span></label></div></div>
+    <div class="fd full"><label class="chk"><input type="checkbox" id="fRegras"> Estou ciente dos requisitos: nível 60+, tag NX obrigatória no nick, respeito e compromisso com a guilda.</label></div>
+   </div>
+   <div class="fmsg" id="fMsg" role="alert"></div>
+   <button type="submit" class="btn btn-red">» Enviar minha ficha no WhatsApp</button>
+   <p class="fnote">Depois de enviar, a gente entra em contato e te adiciona no grupo da guilda.</p>
+  </form>
  </div>
 </section>
 
@@ -234,7 +277,7 @@ footer img{width:70px;margin:0 auto 10px;mix-blend-mode:screen}
  <div class="crown rv">👑</div>
  <div class="h rv d1"><span class="silver">Faça parte da</span><br><span class="redt">Nexus Prime</span></div>
  <p class="rv d2">Se você é comprometido, joga em equipe e busca evolução, a NEXUS PRIME é o seu lugar.</p>
- <a class="btn btn-red rv d3" href="https://wa.me/5565999758849?text=Ol%C3%A1!%20Quero%20fazer%20a%20seletiva%20da%20NEXUS%20PRIME.%20Meu%20nick%3A%20%20%7C%20ID%3A%20%20%7C%20N%C3%ADvel%3A%20%20%7C%20Modo%20(Solo%2FDuo%2FSquad)%3A%20" target="_blank" rel="noopener">» Recrutamento aberto no WhatsApp</a>
+ <a class="btn btn-red rv d3" href="#inscricao">» Fazer minha inscrição</a>
  <div class="socials rv d4">
   <a class="soc" href="https://wa.me/5565999758849?text=Ol%C3%A1!%20Quero%20fazer%20a%20seletiva%20da%20NEXUS%20PRIME.%20Meu%20nick%3A%20%20%7C%20ID%3A%20%20%7C%20N%C3%ADvel%3A%20%20%7C%20Modo%20(Solo%2FDuo%2FSquad)%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>(65) 99975-8849</a>
   <a class="soc" href="https://www.instagram.com/nexus.primme" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>@nexus.primme</a>
@@ -247,7 +290,7 @@ footer img{width:70px;margin:0 auto 10px;mix-blend-mode:screen}
  © 2026 NEXUS PRIME • Guilda de Free Fire. Free Fire é marca da Garena; este site não é oficial da Garena.
 </footer>
 
-<a href="#seletiva" class="btn btn-red float">👑 Seletiva</a>
+<a href="#inscricao" class="btn btn-red float">👑 Inscrição</a>
 
 <script>
 const nav=document.getElementById('nav');
@@ -263,6 +306,30 @@ document.querySelectorAll('.hero,.final').forEach(sec=>{
  for(let i=0;i<60;i++)p.push({x:Math.random()*W,y:Math.random()*H,v:.4+Math.random()*1.4,s:.6+Math.random()*2.2,d:Math.random()*6});
  (function f(){x.clearRect(0,0,W,H);p.forEach(q=>{q.y-=q.v;q.x+=Math.sin((q.y+q.d*50)/40)*.5;if(q.y<-10){q.y=H+10;q.x=Math.random()*W}
   x.fillStyle=`rgba(255,${80+Math.random()*90|0},20,${.5+Math.random()*.5})`;x.shadowBlur=10;x.shadowColor='#ff3a1a';x.beginPath();x.arc(q.x,q.y,q.s,0,7);x.fill()});requestAnimationFrame(f)})();
+});
+// ficha de inscrição -> WhatsApp
+document.getElementById('fichaForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const r=n=>(document.querySelector('input[name="'+n+'"]:checked')||{}).value||'';
+ document.querySelectorAll('.err').forEach(x=>x.classList.remove('err'));
+ const bad=[];
+ ['fNome','fNick','fId','fNivel','fIdade'].forEach(id=>{if(!v(id))bad.push(id)});
+ if(v('fId')&&!/^\d{5,14}$/.test(v('fId')))bad.push('fId');
+ if(v('fNivel')&&!/^\d{1,3}$/.test(v('fNivel')))bad.push('fNivel');
+ if(v('fIdade')&&!/^\d{1,2}$/.test(v('fIdade')))bad.push('fIdade');
+ bad.forEach(id=>document.getElementById(id).classList.add('err'));
+ [['troca','oTroca'],['funcao','oFuncao'],['modo','oModo']].forEach(([n,b])=>{if(!r(n)){bad.push(n);document.getElementById(b).classList.add('err')}});
+ const msg=document.getElementById('fMsg');
+ if(bad.length){msg.textContent='Preencha todos os campos marcados em vermelho.';return}
+ if(+v('fNivel')<60){msg.textContent='O nível mínimo para a seletiva é 60. Upa mais um pouco e volta! 💪';document.getElementById('fNivel').classList.add('err');return}
+ if(!document.getElementById('fRegras').checked){msg.textContent='Marque que está ciente dos requisitos.';return}
+ msg.textContent='';
+ const t='👑 *FICHA DE INSCRIÇÃO — NEXUS PRIME*\n\n'+
+  '*Nome:* '+v('fNome')+'\n*Nick FF:* '+v('fNick')+'\n*ID:* '+v('fId')+'\n*Nível:* '+v('fNivel')+'\n*Idade:* '+v('fIdade')+
+  '\n*Troca de nick:* '+r('troca')+'\n*Função:* '+r('funcao')+'\n*Modo:* '+r('modo')+
+  '\n\n✅ Estou ciente dos requisitos (nível 60+ e tag NX). Quero garantir minha vaga!';
+ window.open('https://wa.me/5565999758849?text='+encodeURIComponent(t),'_blank','noopener');
 });
 </script>
 </body>
