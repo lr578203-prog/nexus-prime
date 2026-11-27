@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS PRIME | Guilda de Free Fire</title>
+<meta name="description" content="NEXUS PRIME — guilda de Free Fire com recrutamento aberto. Treinos, seletivas, campeonatos e eventos internos.">
+<meta property="og:title" content="NEXUS PRIME | Recrutamento aberto">
+<meta property="og:description" content="Faça parte da NEXUS PRIME. Seletiva aberta para jogadores comprometidos.">
+<meta property="og:image" content="img/p1.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#e10600;--red2:#ff2a1a;--gold:#f2b632;--gold2:#ffd970;--silver:#e9e9ee;--bg:#060606;--card:#0e0b0b}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:#f3f3f3;font-family:'Rajdhani',sans-serif;font-size:18px;line-height:1.5;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.h{font-family:'Russo One',sans-serif;font-style:italic;text-transform:uppercase;letter-spacing:.5px;line-height:1}
+.silver{background:linear-gradient(180deg,#fff 0%,#cfcfd6 45%,#8d8d96 55%,#f5f5f7 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.redt{background:linear-gradient(180deg,#ff5a45 0%,#e10600 55%,#8a0400 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.goldt{color:var(--gold)}
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 5vw;transition:.3s}
+nav.scrolled{background:rgba(6,6,6,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(225,6,0,.35)}
+nav .brand{display:flex;align-items:center;gap:10px;font-size:20px}
+nav .brand img{width:52px;mix-blend-mode:screen}
+nav .links{display:flex;gap:26px;font-weight:700;text-transform:uppercase;font-size:15px;letter-spacing:1px}
+nav .links a:hover{color:var(--red2)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:'Russo One';font-style:italic;text-transform:uppercase;padding:16px 30px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:.25s;font-size:17px;letter-spacing:.5px}
+.btn-red{background:linear-gradient(180deg,#ff2a1a,#b00500);color:#fff;box-shadow:0 0 30px rgba(225,6,0,.55)}
+.btn-red:hover{transform:translateY(-3px);box-shadow:0 0 45px rgba(255,42,26,.85)}
+.btn-ghost{background:rgba(255,255,255,.04);border:0;color:#fff;outline:2px solid var(--gold);outline-offset:-2px}
+.btn-ghost:hover{background:rgba(242,182,50,.15)}
+.nav-cta{padding:10px 20px;font-size:14px}
+/* HERO */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/hero.jpg) center 20%/cover no-repeat;transform:scale(1.15);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,6,.55) 0%,rgba(6,6,6,.05) 35%,rgba(6,6,6,.6) 70%,#060606 100%),radial-gradient(ellipse at center,transparent 40%,rgba(0,0,0,.6) 100%)}
+.hero-in{position:relative;z-index:2;width:100%;padding:0 5vw 9vh;text-align:center}
+.hero-logo{width:min(240px,55vw);margin:0 auto -6px;mix-blend-mode:screen;filter:drop-shadow(0 0 25px rgba(225,6,0,.6))}
+.hero h1{font-size:clamp(48px,11vw,140px);filter:drop-shadow(0 4px 18px rgba(0,0,0,.9))}
+.hero .tag{margin:14px auto 30px;font-size:clamp(14px,2.2vw,20px);letter-spacing:8px;text-transform:uppercase;font-weight:600;color:#ddd}
+.hero .tag b{color:var(--gold)}
+.ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border:1px solid rgba(225,6,0,.6);background:rgba(225,6,0,.15);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px;margin-bottom:18px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--red2);box-shadow:0 0 10px var(--red2);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:3;color:var(--red2);font-size:26px;animation:bob 1.6s infinite}
+@keyframes bob{50%{transform:translate(-50%,8px)}}
+/* SECTIONS */
+section{position:relative;padding:110px 5vw}
+.wrap{max-width:1150px;margin:0 auto}
+.title{text-align:center;margin-bottom:56px}
+.title .h{font-size:clamp(38px,6vw,72px)}
+.title p{color:#bbb;margin-top:14px;font-size:20px}
+.line{width:180px;height:3px;margin:20px auto 0;background:linear-gradient(90deg,transparent,var(--red2),var(--gold),var(--red2),transparent)}
+.ember{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+/* MISSÃO */
+.missao{background:linear-gradient(180deg,#060606 0%,rgba(6,6,6,.3) 45%,#060606 100%),url(img/mapa.jpg) center bottom/cover;min-height:80vh;display:flex;align-items:center}
+.missao blockquote{font-size:clamp(24px,3.4vw,40px);font-weight:600;text-align:center;max-width:900px;margin:0 auto;line-height:1.3;text-shadow:0 3px 14px #000}
+.missao blockquote b{color:var(--gold2)}
+/* VALORES */
+.vals{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.val{background:linear-gradient(180deg,#1a0c0b,#0b0707);border:1px solid rgba(225,6,0,.45);padding:30px 14px;text-align:center;clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);transition:.3s;position:relative}
+.val:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 10px 40px rgba(225,6,0,.35)}
+.val .ic{font-size:46px;margin-bottom:12px;filter:drop-shadow(0 0 12px rgba(225,6,0,.7))}
+.val h3{font-size:19px}
+/* ESTRUTURA */
+.grid2{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.est{background:var(--card);border:2px solid transparent;border-image:linear-gradient(135deg,var(--red2),var(--gold),var(--red2)) 1;padding:36px 22px;text-align:left;transition:.3s}
+.est:hover{background:#170a09;box-shadow:0 0 40px rgba(225,6,0,.3)}
+.est .ic{font-size:44px}
+.est h3{font-size:24px;margin:16px 0 8px}
+.est p{color:#b9b9b9;font-size:17px}
+/* ELENCO */
+.elenco{background:radial-gradient(ellipse at top,rgba(225,6,0,.18),transparent 60%)}
+.roster{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.player{position:relative;aspect-ratio:3/4;background:linear-gradient(180deg,#1b0d0c,#080606);border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:20px;overflow:hidden;transition:.3s}
+.player:hover{border-color:var(--red2);transform:translateY(-6px)}
+.player .sil{position:absolute;top:14%;width:55%;opacity:.22;filter:grayscale(1) brightness(1.6)}
+.player .role{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.player .nick{font-size:22px;margin:6px 0 12px}
+.player .st{font-size:13px;padding:5px 12px;border:1px dashed var(--red2);color:var(--red2);font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.player.lider{border-color:var(--gold)}
+.player.lider .st{border:1px solid var(--gold);color:var(--gold)}
+.player.lider .sil{opacity:.9;filter:none;mix-blend-mode:screen;width:70%}
+/* SELETIVA */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{padding:34px 26px;background:var(--card);border-left:4px solid var(--red2);position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;right:18px;top:10px;font-family:'Russo One';font-size:58px;color:rgba(225,6,0,.18);font-style:italic}
+.step h3{font-size:24px;margin-bottom:10px}
+.step p{color:#bbb}
+.req{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.req span{padding:10px 20px;border:1px solid rgba(242,182,50,.55);background:rgba(242,182,50,.07);font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:15px}
+/* GALERIA */
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px}
+.gal img{width:300px;flex:0 0 auto;scroll-snap-align:center;border:1px solid rgba(225,6,0,.4);transition:.3s}
+.gal img:hover{transform:scale(1.03);border-color:var(--gold)}
+.gal::-webkit-scrollbar{height:6px}.gal::-webkit-scrollbar-thumb{background:var(--red)}
+/* CTA FINAL */
+.final{text-align:center;background:linear-gradient(180deg,#060606,rgba(6,6,6,.75) 40%,#060606),url(img/hero.jpg) center 25%/cover;padding:150px 5vw}
+.final>*:not(canvas){position:relative;z-index:2}
+.final .crown{font-size:60px;filter:drop-shadow(0 0 20px rgba(242,182,50,.8))}
+.final .h{font-size:clamp(40px,7vw,90px)}
+.final p{font-size:22px;margin:18px auto 34px;max-width:620px;color:#ddd}
+.socials{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.soc{display:flex;align-items:center;gap:10px;padding:12px 22px;border:1px solid rgba(255,255,255,.18);font-weight:700;transition:.25s}
+.soc:hover{border-color:var(--red2);background:rgba(225,6,0,.12)}
+.soc svg{width:22px;height:22px;fill:#fff}
+footer{text-align:center;padding:34px 5vw;border-top:1px solid rgba(225,6,0,.3);color:#888;font-size:15px}
+footer img{width:70px;margin:0 auto 10px;mix-blend-mode:screen}
+.float{position:fixed;right:18px;bottom:18px;z-index:60;padding:14px 20px;font-size:14px}
+/* REVEAL */
+.rv{opacity:0;transform:translateY(50px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+/* RESPONSIVO */
+@media(max-width:900px){
+ nav .links{display:none}
+ .vals{grid-template-columns:repeat(2,1fr)}.vals .val:last-child{grid-column:span 2}
+ .grid2,.roster{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:1fr}
+ section{padding:80px 5vw}
+ .hero-bg{background-position:58% 20%}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+ <a href="#topo" class="brand h"><img src="img/logo.png" alt="Logo NEXUS PRIME"><span><span class="silver">Nexus</span> <span class="redt">Prime</span></span></a>
+ <div class="links"><a href="#missao">Missão</a><a href="#valores">Valores</a><a href="#estrutura">Estrutura</a><a href="#elenco">Elenco</a><a href="#seletiva">Seletiva</a></div>
+ <a href="#seletiva" class="btn btn-red nav-cta">Recrutamento</a>
+</nav>
+
+<header class="hero" id="topo">
+ <div class="hero-bg"></div>
+ <div class="hero-in">
+  <div class="badge rv"><span class="dot"></span> Recrutamento aberto</div>
+  <img class="hero-logo rv d1" src="img/logo.png" alt="NX">
+  <h1 class="h rv d2"><span class="silver">Nexus</span> <span class="redt">Prime</span></h1>
+  <p class="tag rv d3">Guilda de <b>Free Fire</b> • Só os primes entram</p>
+  <div class="ctas rv d4">
+   <a href="#seletiva" class="btn btn-red">» Quero fazer a seletiva</a>
+   <a href="#missao" class="btn btn-ghost">Conheça a guilda</a>
+  </div>
+ </div>
+ <div class="scroll">⌄</div>
+</header>
+
+<section class="missao" id="missao">
+ <div class="wrap">
+  <div class="title rv"><div class="h"><span class="silver">Nossa</span> <span class="redt">Missão</span></div><div class="line"></div></div>
+  <blockquote class="rv d1">Formar uma equipe <b>forte, competitiva e unida</b>, com foco na evolução, conquistas e no crescimento de todos os membros dentro do <b>Free Fire</b>.</blockquote>
+ </div>
+</section>
+
+<section id="valores">
+ <div class="wrap">
+  <div class="title rv"><div class="h"><span class="silver">Nossos</span> <span class="redt">Valores</span></div><div class="line"></div></div>
+  <div class="vals">
+   <div class="val rv"><div class="ic">🤝</div><h3 class="h silver">Respeito</h3></div>
+   <div class="val rv d1"><div class="ic">👥</div><h3 class="h silver">União</h3></div>
+   <div class="val rv d2"><div class="ic">📈</div><h3 class="h silver">Evolução</h3></div>
+   <div class="val rv d3"><div class="ic">🎮</div><h3 class="h silver">Disciplina</h3></div>
+   <div class="val rv d4"><div class="ic">🏆</div><h3 class="h silver">Competitividade</h3></div>
+  </div>
+ </div>
+</section>
+
+<section id="estrutura" style="background:linear-gradient(180deg,#060606,#0d0505 50%,#060606)">
+ <div class="wrap">
+  <div class="title rv"><div class="h"><span class="silver">Nossa</span> <span class="redt">Estrutura</span></div><p>Organização de guilda profissional, do treino ao campeonato.</p><div class="line"></div></div>
+  <div class="grid2">
+   <div class="est rv"><div class="ic">⚔️</div><h3 class="h silver">Treinos</h3><p>Treinos semanais de rush, rotação e comunicação para a line evoluir junto.</p></div>
+   <div class="est rv d1"><div class="ic">🎯</div><h3 class="h silver">Seletivas</h3><p>Entrada por mérito: quem mostra jogo e atitude garante a vaga.</p></div>
+   <div class="est rv d2"><div class="ic">👑</div><h3 class="h silver">Campeonatos</h3><p>Participação em campeonatos e X1 para colocar a NEXUS no topo.</p></div>
+   <div class="est rv d3"><div class="ic">🔥</div><h3 class="h silver">Eventos internos</h3><p>Salas personalizadas, desafios e lives de recrutamento no TikTok.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="elenco" id="elenco">
+ <div class="wrap">
+  <div class="title rv"><div class="h"><span class="silver">Elenco</span> <span class="redt">Oficial</span></div><p>Cada vaga é conquistada na seletiva. A sua pode ser a próxima.</p><div class="line"></div></div>
+  <div class="roster">
+   <div class="player lider rv"><img class="sil" src="img/logo.png" alt=""><div class="role">Líder</div><div class="nick h silver">Fundador</div><div class="st">Nexus Prime</div></div>
+   <div class="player rv d1"><img class="sil" src="img/logo.png" alt=""><div class="role">Rush</div><div class="nick h silver">Vaga aberta</div><div class="st">Faça sua seletiva</div></div>
+   <div class="player rv d2"><img class="sil" src="img/logo.png" alt=""><div class="role">Suporte</div><div class="nick h silver">Vaga aberta</div><div class="st">Faça sua seletiva</div></div>
+   <div class="player rv d3"><img class="sil" src="img/logo.png" alt=""><div class="role">Sniper</div><div class="nick h silver">Vaga aberta</div><div class="st">Faça sua seletiva</div></div>
+  </div>
+ </div>
+</section>
+
+<section id="seletiva" style="background:linear-gradient(180deg,#060606,#0f0606 50%,#060606)">
+ <div class="wrap">
+  <div class="title rv"><div class="h"><span class="silver">Como</span> <span class="redt">entrar</span></div><p>Três passos para vestir a camisa da NEXUS PRIME.</p><div class="line"></div></div>
+  <div class="steps">
+   <div class="step rv"><h3 class="h silver">Chama na DM</h3><p>Mande seu nick, ID e nível para o @nexus.primme no Instagram ou TikTok.</p></div>
+   <div class="step rv d1"><h3 class="h silver">Faça a seletiva</h3><p>Você joga uma partida de teste com a gente: mostre seu jogo e sua atitude.</p></div>
+   <div class="step rv d2"><h3 class="h silver">Entre no elenco</h3><p>Aprovado? Seu nick entra no elenco oficial e você começa a treinar com a line.</p></div>
+  </div>
+  <div class="req rv"><span>⚡ Nível 50+</span><span>🤝 Respeito</span><span>📅 Compromisso</span><span>📈 Vontade de evoluir</span></div>
+  <div class="ctas rv" style="margin-top:40px"><a class="btn btn-red" href="https://ig.me/m/nexus.primme" target="_blank" rel="noopener">» Quero minha vaga</a></div>
+ </div>
+</section>
+
+<section id="galeria">
+ <div class="wrap">
+  <div class="title rv"><div class="h"><span class="silver">Apresentação</span> <span class="redt">Oficial</span></div><div class="line"></div></div>
+  <div class="gal rv">
+   <img src="img/p1.jpg" alt="Conheça a NEXUS PRIME" loading="lazy">
+   <img src="img/p2.jpg" alt="Nossa missão" loading="lazy">
+   <img src="img/p3.jpg" alt="Nossos valores" loading="lazy">
+   <img src="img/p4.jpg" alt="Nossa estrutura" loading="lazy">
+   <img src="img/p5.jpg" alt="Faça parte da NEXUS PRIME" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="crown rv">👑</div>
+ <div class="h rv d1"><span class="silver">Faça parte da</span><br><span class="redt">Nexus Prime</span></div>
+ <p class="rv d2">Se você é comprometido, joga em equipe e busca evolução, a NEXUS PRIME é o seu lugar.</p>
+ <a class="btn btn-red rv d3" href="https://ig.me/m/nexus.primme" target="_blank" rel="noopener">» Recrutamento aberto</a>
+ <div class="socials rv d4">
+  <a class="soc" href="https://www.instagram.com/nexus.primme" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>@nexus.primme</a>
+  <a class="soc" href="https://www.tiktok.com/@nexus.primme" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 01-3.8-4.2V2h-3.4v13.4a2.9 2.9 0 01-5.2 1.7 2.9 2.9 0 013.2-4.5V9.2a6.3 6.3 0 00-5.4 10.7 6.3 6.3 0 0010.8-4.4V8.7a8.2 8.2 0 004.8 1.5V6.8z"/></svg>@nexus.primme</a>
+ </div>
+</section>
+
+<footer>
+ <img src="img/logo.png" alt="">
+ © 2026 NEXUS PRIME • Guilda de Free Fire. Free Fire é marca da Garena; este site não é oficial da Garena.
+</footer>
+
+<a href="#seletiva" class="btn btn-red float">👑 Seletiva</a>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>40);
+ const bg=document.querySelector('.hero-bg');if(scrollY<innerHeight)bg.style.translate='0 '+(scrollY*.35)+'px';},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// faíscas
+document.querySelectorAll('.hero,.final').forEach(sec=>{
+ const c=document.createElement('canvas');c.className='ember';c.style.zIndex=1;sec.appendChild(c);
+ const x=c.getContext('2d');let W,H,p=[];
+ const rs=()=>{W=c.width=sec.offsetWidth;H=c.height=sec.offsetHeight};rs();addEventListener('resize',rs);
+ for(let i=0;i<60;i++)p.push({x:Math.random()*W,y:Math.random()*H,v:.4+Math.random()*1.4,s:.6+Math.random()*2.2,d:Math.random()*6});
+ (function f(){x.clearRect(0,0,W,H);p.forEach(q=>{q.y-=q.v;q.x+=Math.sin((q.y+q.d*50)/40)*.5;if(q.y<-10){q.y=H+10;q.x=Math.random()*W}
+  x.fillStyle=`rgba(255,${80+Math.random()*90|0},20,${.5+Math.random()*.5})`;x.shadowBlur=10;x.shadowColor='#ff3a1a';x.beginPath();x.arc(q.x,q.y,q.s,0,7);x.fill()});requestAnimationFrame(f)})();
+});
+</script>
+</body>
+</html>
